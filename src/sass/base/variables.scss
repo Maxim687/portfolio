@@ -1,0 +1,12 @@
+$hue: 180;
+
+$first-color: hsl($hue, 80%, 48%);
+$first-color-alt: hsl($hue, 80%, 44%);
+$white-color: hsl($hue, 8%, 92%);
+$black-color: hsl($hue, 4%, 8%);
+$gray-color: hsl($hue, 4%, 50%);
+$body-color: hsl($hue, 8%, 8%);
+$container-color: hsl($hue, 8%, 12%);
+
+$z-tooltip: 10;
+$z-fixed: 100;

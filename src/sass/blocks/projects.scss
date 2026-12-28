@@ -1,0 +1,79 @@
+@use "/src/sass/base/variables.scss" as *;
+
+.projects {
+  padding-block: 40px 40px;
+  &__container {
+    row-gap: 32px;
+  }
+  &__card {
+    position: relative;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 8px 16px hsla(0, 0%, 0%, 0.5);
+    transition: box-shadow 0.4s;
+    &:hover {
+      box-shadow: 0 8px 16px hsla($hue, 80%, 48%, 0.2);
+      & .projects__data {
+        opacity: 1;
+        pointer-events: initial;
+      }
+    }
+  }
+  &__data {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: hsla($hue, 8%, 8%, 0.4);
+    backdrop-filter: blur(16px);
+    display: grid;
+    place-content: center;
+    row-gap: 8px;
+    text-align: center;
+    padding: 0 16px;
+    border-radius: 16px;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.4s;
+  }
+  &__data .button {
+    justify-self: center;
+    background-color: hsla($hue, 8%, 8%, 0.4);
+    margin-top: 8px;
+  }
+  &__img {
+    max-height: 200px;
+    min-height: 178px;
+    width: 100%;
+    height: 100%;
+    object-position: center;
+    object-fit: cover;
+  }
+}
+
+@media screen and (min-width: 540px) {
+  .projects__container {
+    grid-template-columns: 400px;
+    justify-content: center;
+  }
+}
+
+@media screen and (min-width: 768px) {
+  .projects__container {
+    grid-template-columns: repeat(2, 350px);
+  }
+}
+
+@media screen and (min-width: 1200px) {
+  .projects {
+    padding-block: 128px 64px;
+    &__container {
+      grid-template-columns: repeat(3, 1fr);
+      gap: 48px 32px;
+    }
+    &__data .button {
+      margin-top: 16px;
+    }
+  }
+}

@@ -1,0 +1,62 @@
+@use "/src/sass/base/variables.scss" as *;
+
+.footer {
+  padding-block: 80px 32px;
+  &__container {
+    row-gap: 32px;
+  }
+  &__links,
+  &__social {
+    display: flex;
+    justify-content: center;
+  }
+  &__logo {
+    color: $white-color;
+    font-weight: 600;
+    justify-self: center;
+    margin-bottom: 16px;
+    transition: color 0.4s;
+    &:hover {
+      color: $first-color;
+    }
+  }
+  &__links {
+    column-gap: 32px;
+  }
+  &__link {
+    color: $white-color;
+    transition: color 0.4s;
+    &:hover {
+      color: $first-color;
+    }
+  }
+  &__social {
+    column-gap: 24px;
+    &-link {
+      color: $first-color;
+      font-size: 24px;
+      transition: transform 0.4s;
+      &:hover {
+        transform: translateY(-4px);
+      }
+    }
+  }
+}
+
+@media screen and (min-width: 1200px) {
+  .footer__container {
+    grid-template-columns: repeat(3, 1fr);
+    align-items: center;
+  }
+  .footer__logo {
+    font-size: 20px;
+    justify-self: flex-start;
+    margin-bottom: 0;
+  }
+  .footer__links {
+    column-gap: 48px;
+  }
+  .footer__social {
+    justify-self: flex-end;
+  }
+}

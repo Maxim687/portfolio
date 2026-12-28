@@ -1,0 +1,109 @@
+@use "/src/sass/base/variables.scss" as *;
+
+.about {
+  padding-block: 40px 40px;
+  &__container {
+    row-gap: 64px;
+  }
+  &__content {
+    display: grid;
+    row-gap: 48px;
+  }
+  &__data {
+    text-align: center;
+  }
+  &__descr {
+    margin-bottom: 48px;
+  }
+  &__subtitle {
+    display: flex;
+    align-items: center;
+    column-gap: 8px;
+    color: $first-color;
+    margin-bottom: 16px;
+    & i {
+      font-size: 24px;
+      font-weight: initial;
+    }
+  }
+  &__items {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+  }
+  &__item {
+    background-color: $first-color;
+    padding: 8px 12px;
+    border-radius: 32px;
+    color: $black-color;
+    font-weight: 600;
+    border: 2px solid $body-color;
+    cursor: default;
+    transition:
+      background-color 0.4s,
+      color 0.4s,
+      border-color 0.4s;
+    &:hover {
+      background-color: $body-color;
+      color: $white-color;
+      border-color: $first-color;
+    }
+  }
+  &__image {
+    width: 240px;
+    height: 240px;
+    background-color: $white-color;
+    border-radius: 16px;
+    overflow: hidden;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    justify-self: center;
+    box-shadow: 0 8px 32px hsla($hue, 80%, 48%, 0.3);
+  }
+  &__img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: drop-shadow(0 4px 16px hsla(0, 0%, 0%, 0.2));
+  }
+}
+
+@media screen and (min-width: 540px) {
+  .about__container {
+    grid-template-columns: 400px;
+    justify-content: center;
+  }
+}
+
+@media screen and (min-width: 768px) {
+  .about__container {
+    grid-template-columns: repeat(2, 350px);
+    align-items: center;
+  }
+  .about__data {
+    text-align: initial;
+  }
+}
+
+@media screen and (min-width: 1200px) {
+  .about {
+    &__container {
+      grid-template-columns: 540px 400px;
+      column-gap: 96px;
+      padding-block: 80px 48px;
+    }
+    &__content {
+      row-gap: 80px;
+    }
+    &__data .section__title {
+      margin-bottom: 24px;
+    }
+    &__image {
+      width: 400px;
+      height: 400px;
+      border-radius: 24px;
+    }
+  }
+}

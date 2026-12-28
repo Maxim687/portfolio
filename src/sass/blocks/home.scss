@@ -1,0 +1,121 @@
+@use "/src/sass/base/variables.scss" as *;
+
+.home {
+  padding-block: 84px 40px;
+  &__wrapper {
+    row-gap: 64px;
+  }
+  &__content {
+    position: relative;
+    justify-self: center;
+  }
+  &__img {
+    width: 240px;
+    height: 240px;
+    background-color: $white-color;
+    border-radius: 50%;
+    overflow: hidden;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    border: 5px solid $first-color;
+    box-shadow: 0 8px 32px hsla($hue, 80%, 48%, 0.3);
+  }
+  &__image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  &__social {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: -40px;
+    display: grid;
+    align-content: center;
+    row-gap: 24px;
+  }
+  &__link {
+    color: $white-color;
+    font-size: 24px;
+    transition:
+      transform 0.4s,
+      color 0.4s;
+    &:hover {
+      transform: translateY(-4px);
+      color: $first-color;
+    }
+  }
+  &__data {
+    text-align: center;
+    row-gap: 16px;
+  }
+  &__subtitle span {
+    color: $first-color;
+  }
+  &__title {
+    color: $first-color;
+  }
+  &__buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    justify-content: center;
+    margin-top: 32px;
+  }
+}
+
+@media screen and (min-width: 540px) {
+  .home {
+    &__wrapper {
+      grid-template-columns: 400px;
+      justify-content: center;
+    }
+  }
+}
+
+@media screen and (min-width: 768px) {
+  .home {
+    &__wrapper {
+      grid-template-columns: repeat(2, 350px);
+      align-items: center;
+    }
+    &__data {
+      text-align: left;
+    }
+    &__buttons {
+      justify-content: flex-start;
+    }
+  }
+}
+
+@media screen and (min-width: 992px) {
+  .home {
+    padding-block: 136px 32px;
+  }
+}
+
+@media screen and (min-width: 1200px) {
+  .home {
+    &__wrapper {
+      grid-template-columns: 400px 460px;
+      column-gap: 70px;
+      padding-block: 128px 48px;
+    }
+    &__img {
+      width: 400px;
+      height: 400px;
+      border-width: 8px;
+    }
+    &__social {
+      left: -64px;
+    }
+    &__data {
+      row-gap: 24px;
+    }
+    &__buttons {
+      margin-top: 42px;
+      column-gap: 24px;
+    }
+  }
+}

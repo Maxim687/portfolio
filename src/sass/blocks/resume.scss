@@ -1,0 +1,74 @@
+@use "/src/sass/base/variables.scss" as *;
+
+.resume {
+  padding-block: 40px 40px;
+  &__container {
+    row-gap: 64px;
+    align-items: start;
+  }
+  &__content {
+    row-gap: 16px;
+  }
+  &__subtitle {
+    display: flex;
+    align-items: center;
+    column-gap: 8px;
+    color: $first-color;
+    & i {
+      font-size: 24px;
+      font-weight: initial;
+    }
+  }
+  &__list {
+    row-gap: 32px;
+  }
+  &__data {
+    display: grid;
+    row-gap: 8px;
+  }
+  &__info {
+    display: flex;
+    column-gap: 24px;
+    flex-wrap: wrap;
+    color: $gray-color;
+    & address {
+      font-style: initial;
+      flex-shrink: 0;
+    }
+  }
+  &__title {
+    font-weight: 700;
+  }
+  &__descr {
+    font-weight: 300;
+  }
+}
+
+@media screen and (min-width: 540px) {
+  .resume__container {
+    grid-template-columns: 400px;
+    justify-content: center;
+  }
+}
+
+@media screen and (min-width: 768px) {
+  .resume__container {
+    grid-template-columns: repeat(2, 350px);
+  }
+}
+
+@media screen and (min-width: 1200px) {
+  .resume {
+    padding-block: 128px 64px;
+  }
+  .resume__container {
+    grid-template-columns: repeat(2, 465px);
+    column-gap: 112px;
+  }
+  .resume__content {
+    row-gap: 24px;
+  }
+  .resume__list {
+    row-gap: 48px;
+  }
+}

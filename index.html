@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta
+            name="description"
+            content="Maxim Tymoshchuk — web developer from Kyiv. Portfolio with projects, education and contacts."
+        />
+        <title>Maxim Tymoshchuk | Web Developer</title>
+        <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Unbounded:wght@200..900&display=swap"
+            rel="stylesheet"
+        />
+    </head>
+    <body>
+        <%- include('/src/partials/header.html') %>
+
+        <main>
+            <section class="home" id="home">
+                <div class="container">
+                    <div class="home__wrapper grid">
+                        <div class="home__content">
+                            <div class="home__img">
+                                <img
+                                    src="./src/img/hero/hero-img.jpg"
+                                    alt="hero-img"
+                                    class="home__image"
+                                />
+                            </div>
+                            <div class="home__social">
+                                <a
+                                    href="https://www.instagram.com/maxim_tymoshchuk_22?dlrf=aHc4OXNmaWtqMThu&utm_source=qr"
+                                    target="_blank"
+                                    class="home__link"
+                                >
+                                    <i class="ri-instagram-line"></i>
+                                </a>
+                                <a
+                                    href="https://github.com/Maxim687"
+                                    target="_blank"
+                                    class="home__link"
+                                >
+                                    <i class="ri-github-fill"></i>
+                                </a>
+                                <a
+                                    href="https://t.me/Max1m_22"
+                                    target="_blank"
+                                    class="home__link"
+                                >
+                                    <i class="ri-telegram-fill"></i>
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="home__data grid">
+                            <p class="home__subtitle">
+                                Hi, I'm a
+                                <span id="home-typed"></span>
+                            </p>
+
+                            <h1 class="home__title fs-big">Maxim Tymoshchuk</h1>
+
+                            <p class="home__description">
+                                Web developer from Kyiv with a Bachelor's degree
+                                in Computer Science and a Master's in Software
+                                Engineering. I build responsive websites with
+                                HTML, CSS and JavaScript, and I enjoy learning
+                                new things.
+                            </p>
+
+                            <div class="home__buttons">
+                                <a
+                                    href="./cv/Maxim_Tymoshchuk_CV_EN.pdf"
+                                    class="button"
+                                    download="Maxim_Tymoshchuk_CV.pdf"
+                                    >Download CV</a
+                                >
+                                <a href="#projects" class="button button__ghost"
+                                    >Projects</a
+                                >
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="about" id="about">
+                <div class="about__container container grid">
+                    <div class="about__content">
+                        <div class="about__data">
+                            <h2 class="about__title section__title">
+                                About Me
+                            </h2>
+
+                            <p class="about__descr">
+                                I'm passionate about web development and always
+                                learning something new. I studied it at
+                                university, through online courses and hands-on
+                                guides, and completed an internship at the web
+                                studio uCreate Capital, where we built a real
+                                product. I learn quickly, and what I don't know
+                                yet doesn't stop me: I dig in until I find a
+                                solution. I use AI tools confidently, and with
+                                their help I built Vanilla JS Modules, a set of
+                                lightweight UI components. Right now I'm
+                                deepening my JavaScript, and React is next.
+                            </p>
+
+                            <a href="#contacts" class="button button__ghost"
+                                >Contact Me</a
+                            >
+                        </div>
+
+                        <div class="about__skills">
+                            <h3 class="about__subtitle fs-h3">
+                                <i class="ri-bookmark-3-fill"></i>
+                                <span>Skills</span>
+                            </h3>
+
+                            <ul class="about__items">
+                                <li class="about__item">HTML</li>
+                                <li class="about__item">CSS</li>
+                                <li class="about__item">SCSS</li>
+                                <li class="about__item">JavaScript</li>
+                                <li class="about__item">BEM</li>
+                                <li class="about__item">Vite</li>
+                                <li class="about__item">NPM</li>
+                                <li class="about__item">Git</li>
+                                <li class="about__item">Figma</li>
+                                <li class="about__item">WordPress</li>
+                                <li class="about__item">ACF</li>
+                                <li class="about__item">AI</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="about__image">
+                        <img
+                            src="./src/img/about/about-img.jpg"
+                            alt="about-photo"
+                            class="about__img"
+                        />
+                    </div>
+                </div>
+            </section>
+
+            <section class="projects container" id="projects">
+                <h2 class="section__title">Projects</h2>
+                <div class="projects__container grid">
+                    <article class="projects__card">
+                        <img
+                            src="src/img/projects/ceramic-soul.jpg"
+                            alt="image"
+                            class="projects__img"
+                        />
+
+                        <div class="projects__data">
+                            <h3 class="projects__title fs-h3">Ceramic Soul</h3>
+                            <p class="projects__descr fs-small">
+                                Responsive multi-page website with a consistent
+                                layout across all pages.
+                            </p>
+                            <a
+                                href="https://maxim687.github.io/ceramic_soul/"
+                                target="_blank"
+                                class="button button__ghost"
+                                >View Project</a
+                            >
+                        </div>
+                    </article>
+                    <article class="projects__card">
+                        <img
+                            src="src/img/projects/surfing-school.jpg"
+                            alt="image"
+                            class="projects__img"
+                        />
+
+                        <div class="projects__data">
+                            <h3 class="projects__title fs-h3">
+                                Surfing school
+                            </h3>
+                            <p class="projects__descr fs-small">
+                                Clean, responsive landing page for a surf
+                                school.
+                            </p>
+                            <a
+                                href="https://maxim687.github.io/surfing_school/"
+                                target="_blank"
+                                class="button button__ghost"
+                                >View Project</a
+                            >
+                        </div>
+                    </article>
+                    <article class="projects__card">
+                        <img
+                            src="src/img/projects/loft-house.jpg"
+                            alt="image"
+                            class="projects__img"
+                        />
+
+                        <div class="projects__data">
+                            <h3 class="projects__title fs-h3">Loft House</h3>
+                            <p class="projects__descr fs-small">
+                                Responsive landing page with a clear structure
+                                and adaptive layout.
+                            </p>
+                            <a
+                                href="https://maxim687.github.io/loft-house/"
+                                target="_blank"
+                                class="button button__ghost"
+                                >View Project</a
+                            >
+                        </div>
+                    </article>
+                    <article class="projects__card">
+                        <img
+                            src="src/img/projects/oculus.jpg"
+                            alt="image"
+                            class="projects__img"
+                        />
+
+                        <div class="projects__data">
+                            <h3 class="projects__title fs-h3">Oculus</h3>
+                            <p class="projects__descr fs-small">
+                                Responsive website with a layout built on CSS
+                                Grid.
+                            </p>
+                            <a
+                                href="https://maxim687.github.io/oculus/"
+                                target="_blank"
+                                class="button button__ghost"
+                                >View Project</a
+                            >
+                        </div>
+                    </article>
+                    <article class="projects__card">
+                        <img
+                            src="src/img/projects/sup-board.jpg"
+                            alt="image"
+                            class="projects__img"
+                        />
+
+                        <div class="projects__data">
+                            <h3 class="projects__title fs-h3">Sup Board</h3>
+                            <p class="projects__descr fs-small">
+                                Landing page with a complex layout built with
+                                many absolutely positioned elements.
+                            </p>
+                            <a
+                                href="https://maxim687.github.io/sup_board/"
+                                target="_blank"
+                                class="button button__ghost"
+                                >View Project</a
+                            >
+                        </div>
+                    </article>
+                    <article class="projects__card">
+                        <img
+                            src="src/img/projects/vanilla-js-modules-img.png"
+                            alt="image"
+                            class="projects__img"
+                        />
+
+                        <div class="projects__data">
+                            <h3 class="projects__title fs-h3">
+                                Vanilla JS Modules
+                            </h3>
+                            <p class="projects__descr fs-small">
+                                Lightweight, dependency-free UI modules in
+                                vanilla JS: tabs, modal, accordion, toast, timer
+                                and forms.
+                            </p>
+                            <a
+                                href="https://maxim687.github.io/vanilla-js-modules/"
+                                target="_blank"
+                                class="button button__ghost"
+                                >View Project</a
+                            >
+                        </div>
+                    </article>
+                </div>
+            </section>
+
+            <section class="resume container" id="resume">
+                <h2 class="section__title">My Resume</h2>
+
+                <div class="resume__container grid">
+                    <div class="resume__content grid">
+                        <h3 class="resume__subtitle fs-h2">
+                            <i class="ri-award-fill"></i>
+                            <span>Experience & Courses</span>
+                        </h3>
+
+                        <div class="resume__list grid">
+                            <div class="resume__data">
+                                <h3 class="resume__title fs-h2">
+                                    Web Development Intern
+                                </h3>
+
+                                <div class="resume__info fs-small">
+                                    <address>uCreate Capital</address>
+                                    <address>2024</address>
+                                </div>
+
+                                <p class="resume__descr">
+                                    Internship at a web studio, where we built a
+                                    real product.
+                                </p>
+                            </div>
+                            <div class="resume__data">
+                                <h3 class="resume__title fs-h2">
+                                    Complete JavaScript Course
+                                </h3>
+
+                                <div class="resume__info fs-small">
+                                    <address>Udemy</address>
+                                </div>
+
+                                <p class="resume__descr">
+                                    Started with JavaScript and React at once,
+                                    then went back to study JavaScript properly.
+                                    React is next.
+                                </p>
+                            </div>
+                            <div class="resume__data">
+                                <h3 class="resume__title fs-h2">
+                                    Web Developer Course
+                                </h3>
+
+                                <div class="resume__info fs-small">
+                                    <address>Udemy</address>
+                                </div>
+
+                                <p class="resume__descr">
+                                    Foundations of web development and
+                                    responsive layout.
+                                </p>
+                            </div>
+                            <div class="resume__data">
+                                <h3 class="resume__title fs-h2">
+                                    WordPress Layout &amp; Themes
+                                </h3>
+
+                                <div class="resume__info fs-small">
+                                    <address>Udemy</address>
+                                </div>
+
+                                <p class="resume__descr">
+                                    Turning layouts into custom WordPress
+                                    themes.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="resume__content grid">
+                        <h3 class="resume__subtitle fs-h2">
+                            <i class="ri-graduation-cap-fill"></i>
+                            <span>Education</span>
+                        </h3>
+
+                        <div class="resume__list grid">
+                            <div class="resume__data">
+                                <h3 class="resume__title fs-h2">
+                                    Bachelor's in Computer Science
+                                </h3>
+
+                                <div class="resume__info fs-small">
+                                    <address>
+                                        State University of Trade and Economics
+                                    </address>
+                                    <address>2021 - 2025</address>
+                                </div>
+
+                                <p class="resume__descr">
+                                    Programming and computer science
+                                    fundamentals, plus my first steps in web
+                                    development.
+                                </p>
+                            </div>
+                            <div class="resume__data">
+                                <h3 class="resume__title fs-h2">
+                                    Master's in Software Engineering
+                                </h3>
+
+                                <div class="resume__info fs-small">
+                                    <address>
+                                        State University of Trade and Economics
+                                    </address>
+                                    <address>2025 - 2027</address>
+                                </div>
+
+                                <p class="resume__descr">
+                                    Software design, development and engineering
+                                    practices.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="contact container" id="contacts">
+                <h2 class="section__title">Contact Me</h2>
+
+                <div class="contact__container grid">
+                    <div class="contact__form-container">
+                        <form
+                            action="https://formspree.io/f/moeezong"
+                            method="post"
+                            class="contact__form grid"
+                            id="contact-form"
+                        >
+                            <input
+                                type="text"
+                                placeholder="Name"
+                                name="user_name"
+                                required
+                                class="contact__input"
+                            />
+                            <input
+                                type="email"
+                                placeholder="Email"
+                                name="user_email"
+                                required
+                                class="contact__input"
+                            />
+
+                            <textarea
+                                name="user_message"
+                                placeholder="Message"
+                                required
+                                class="contact__input contact__area"
+                            ></textarea>
+
+                            <button class="button" type="submit">
+                                Send Message
+                            </button>
+
+                            <p
+                                class="contact__message fs-small"
+                                id="contact-message"
+                            ></p>
+                        </form>
+                    </div>
+
+                    <div class="contact__content grid">
+                        <div class="contact__data grid">
+                            <address class="contact__address">
+                                <i class="ri-mail-fill"></i>
+                                <span>maximtymoshchuk687@gmail.com</span>
+                            </address>
+                            <address class="contact__address">
+                                <i class="ri-smartphone-fill"></i>
+                                <span>+380634176134</span>
+                            </address>
+                            <address class="contact__address">
+                                <i class="ri-map-pin-2-fill"></i>
+                                <span>Kyiv, Ukraine</span>
+                            </address>
+                        </div>
+                        <div class="contact__social">
+                            <a
+                                href="https://wa.me/qr/M5P56MVX32MWA1"
+                                target="_blank"
+                                class="contact__link"
+                            >
+                                <i class="ri-whatsapp-fill"></i>
+                            </a>
+                            <a
+                                href="https://t.me/Max1m_22"
+                                target="_blank"
+                                class="contact__link"
+                            >
+                                <i class="ri-telegram-fill"></i>
+                            </a>
+                            <a
+                                href="https://www.instagram.com/maxim_tymoshchuk_22?dlrf=aHc4OXNmaWtqMThu&utm_source=qr"
+                                target="_blank"
+                                class="contact__link"
+                            >
+                                <i class="ri-instagram-line"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <%- include('/src/partials/footer.html') %>
+
+        <a href="#" class="scrollup" id="scroll-up">
+            <i class="ri-arrow-up-line"></i>
+        </a>
+
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/scrollReveal.js/4.0.9/scrollreveal.js"></script>
+        <script type="module" src="/src/js/script.js"></script>
+    </body>
+</html>
